@@ -1,0 +1,1 @@
+{"version":"0.2.0","configurations":[{"type":"java","name":"Gestion Pharmacie","request":"launch","mainClass":"Main","cwd":"${workspaceFolder}"}]}
